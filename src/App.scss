@@ -1,0 +1,223 @@
+/* Define color palette */
+$primary-color: #4CAF50; /* Green */
+$secondary-color: #FF7043; /* Orange */
+$background-color: #f7f9fc; /* Light gray background */
+$button-hover: #388E3C; /* Dark green for hover */
+$button-active: #388E3C; /* Dark green for active state */
+$font-family: 'Roboto', sans-serif;
+
+/* Global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-family;
+  background-color: $background-color;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #333;
+}
+
+/* Header styles */
+h1 {
+  font-size: 2.5rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-align: center;
+  color: $primary-color;
+}
+
+/* Main container */
+#app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  width: 100%;
+  max-width: 450px;
+  margin: 20px;
+}
+
+/* Clock container */
+#clock {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  padding: 30px;
+  border-radius: 8px;
+  background-color: #fafafa;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#timer-label {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+#time-left {
+  font-size: 3rem;
+  font-weight: 700;
+  color: $primary-color;
+}
+
+/* Controls */
+#controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+  gap: 15px;
+}
+
+button {
+  padding: 12px 24px;
+  margin: 5px;
+  font-size: 1.2rem;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: $button-hover;
+  color: white;
+}
+
+button:active {
+  background-color: $button-active;
+  color: white;
+}
+
+/* Break & Session Controls */
+#break-label, #session-label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #555;
+}
+
+#break-length, #session-length {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 15px;
+}
+
+#break-decrement, #break-increment, #session-decrement, #session-increment {
+  padding: 10px 15px;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  background-color: #f2f2f2;
+  border: 1px solid #ddd;
+  transition: all 0.3s ease;
+}
+
+#break-decrement:hover, #break-increment:hover, #session-decrement:hover, #session-increment:hover {
+  background-color: $primary-color;
+  color: white;
+}
+
+#start_stop {
+  background-color: $primary-color;
+  color: white;
+}
+
+#reset {
+  background-color: #FF7043;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  /* Adjust title size */
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+
+  /* Main container */
+  #app {
+    padding: 15px;
+    max-width: 350px;
+  }
+
+  #clock {
+    font-size: 2.5rem;
+    padding: 25px;
+  }
+
+  #timer-label {
+    font-size: 1.2rem;
+  }
+
+  #time-left {
+    font-size: 2rem;
+  }
+
+  /* Adjust buttons size */
+  button {
+    padding: 10px 20px;
+    font-size: 1rem;
+  }
+
+  #break-length, #session-length {
+    font-size: 1.8rem;
+  }
+
+  #break-decrement, #break-increment, #session-decrement, #session-increment {
+    padding: 8px 12px;
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Adjust title size */
+  h1 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+  }
+
+  /* Main container */
+  #app {
+    padding: 10px;
+    max-width: 300px;
+  }
+
+  #clock {
+    font-size: 2rem;
+    padding: 20px;
+  }
+
+  #timer-label {
+    font-size: 1rem;
+  }
+
+  #time-left {
+    font-size: 1.8rem;
+  }
+
+  /* Adjust button sizes for small screens */
+  button {
+    padding: 8px 18px;
+    font-size: 0.9rem;
+  }
+
+  #break-length, #session-length {
+    font-size: 1.6rem;
+  }
+
+  #break-decrement, #break-increment, #session-decrement, #session-increment {
+    padding: 6px 10px;
+    font-size: 1.2rem;
+  }
+}
